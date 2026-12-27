@@ -8,7 +8,10 @@ export default defineConfig({
   staged: {
     "*": "vp check --fix",
   },
-  fmt: {},
+  fmt: {
+    // drizzle-kit が自動生成するファイルは整形しない
+    ignorePatterns: ["migrations/**"],
+  },
   lint: {
     plugins: ["react", "typescript", "oxc"],
     rules: {

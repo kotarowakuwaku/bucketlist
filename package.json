@@ -4,14 +4,22 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vp dev",
-    "build": "tsc -b && vp build",
+    "dev": "cf dev",
+    "build": "pnpm typegen && tsc -b && cf build",
+    "deploy": "cf deploy",
+    "check": "vp check",
     "lint": "vp lint",
-    "preview": "vp preview",
+    "typecheck": "pnpm typegen && tsc -b",
+    "typegen": "cf workers types",
+    "test": "vp test",
     "prepare": "vp config",
-    "deploy": "cf deploy"
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "cf d1 migrations apply __D1_DATABASE_ID__ --local",
+    "db:migrate:remote": "cf d1 migrations apply __D1_DATABASE_ID__"
   },
   "dependencies": {
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -22,6 +30,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "cf": "^1.4.0",
+    "drizzle-kit": "^0.31.11",
     "typescript": "~7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
