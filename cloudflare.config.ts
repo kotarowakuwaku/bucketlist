@@ -18,7 +18,7 @@ export default defineConfig({
       runWorkerFirst: ["/api/*"],
     },
     env: {
-      DB: bindings.d1({ name: "bucketlist-db" }),
+      DB: bindings.d1({ name: "bucketlist-db", id: "1f5b1e1c-e064-4010-95e5-edc69a72315d" }),
     },
   },
 });

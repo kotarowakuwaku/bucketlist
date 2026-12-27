@@ -14,8 +14,8 @@
     "test": "vp test",
     "prepare": "vp config",
     "db:generate": "drizzle-kit generate",
-    "db:migrate:local": "cf d1 migrations apply __D1_DATABASE_ID__ --local",
-    "db:migrate:remote": "cf d1 migrations apply __D1_DATABASE_ID__"
+    "db:migrate:local": "cf d1 migrations apply 1f5b1e1c-e064-4010-95e5-edc69a72315d --local",
+    "db:migrate:remote": "cf d1 migrations apply 1f5b1e1c-e064-4010-95e5-edc69a72315d"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
