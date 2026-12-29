@@ -1,6 +1,9 @@
 # bucketlist
 
-友達グループで「やりたいことリスト」と思い出を共有する Web アプリ。設計は [docs/design.md](docs/design.md) を参照。
+友達グループで「やりたいことリスト」と思い出を共有する Web アプリ。
+
+- 仕様: [docs/design.md](docs/design.md)
+- 開発の進め方・アーキテクチャ・実装の順番: [docs/development.md](docs/development.md)
 
 ## 構成
 
